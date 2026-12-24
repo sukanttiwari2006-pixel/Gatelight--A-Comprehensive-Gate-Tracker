@@ -1,0 +1,11 @@
+node_modules/
+build-temp/
+dist/
+release/
+coverage/
+.playwright-cli/
+.DS_Store
+*.log
+*.exe
+.env*
+!.env.example

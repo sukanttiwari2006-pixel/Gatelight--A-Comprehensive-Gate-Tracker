@@ -1,0 +1,38 @@
+appId: com.gatelight.tracker
+productName: GateLight
+copyright: Copyright © 2026 GateLight
+directories:
+  buildResources: build
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - build/icon.png
+  - package.json
+win:
+  icon: build/icon.ico
+  artifactName: ${productName}-${version}-${arch}.${ext}
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: GateLight
+  artifactName: ${productName}-Setup-${version}.${ext}
+portable:
+  artifactName: ${productName}-Portable-${version}.exe
+mac:
+  icon: build/icon.png
+  target:
+    - dmg
+linux:
+  icon: build/icon.png
+  target:
+    - AppImage

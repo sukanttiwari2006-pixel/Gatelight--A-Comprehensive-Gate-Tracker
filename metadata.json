@@ -1,0 +1,6 @@
+{
+  "name": "GateLight — GATE Syllabus Tracker",
+  "description": "Offline-first dark mode GATE syllabus tracker for Windows with editable exam years, topic dropdowns for lectures, PYQs, and revisions, Pomodoro focus timer, floating widget, and study analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

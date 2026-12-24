@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0D121B"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" stroke="#253247" stroke-width="4"/>
+  <!-- Architectural Gate Arch / Precision Progress Symbol -->
+  <path d="M132 372V220C132 151.517 187.517 96 256 96C324.483 96 380 151.517 380 220V372" stroke="#4E8DF5" stroke-width="32" stroke-linecap="round"/>
+  <path d="M196 372V232C196 198.863 222.863 172 256 172C289.137 172 316 198.863 316 232V372" stroke="#EEF2F7" stroke-width="24" stroke-linecap="round"/>
+  <path d="M108 372H404" stroke="#2E3A4F" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="256" cy="264" r="24" fill="#28B47E"/>
+</svg>
