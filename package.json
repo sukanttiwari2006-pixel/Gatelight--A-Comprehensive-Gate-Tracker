@@ -2,6 +2,7 @@
   "name": "gatelight",
   "private": true,
   "version": "1.0.0",
+  "author": "GateLight",
   "description": "Offline-first dark mode GATE syllabus tracker for Windows with Pomodoro timer, floating widget, and analytics.",
   "main": "electron/main.cjs",
   "type": "module",

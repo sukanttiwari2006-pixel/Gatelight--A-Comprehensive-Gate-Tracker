@@ -4,6 +4,7 @@ copyright: Copyright © 2026 GateLight
 directories:
   buildResources: build
   output: release
+npmRebuild: false
 files:
   - dist/**/*
   - electron/**/*

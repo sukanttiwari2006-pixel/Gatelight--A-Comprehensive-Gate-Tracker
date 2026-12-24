@@ -23,7 +23,7 @@ jobs:
           node-version: 22
 
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
+        run: npm install --no-audit --no-fund --legacy-peer-deps
 
       - name: Type check
         run: npm run lint
@@ -35,9 +35,11 @@ jobs:
         run: npm run build:electron
 
       - name: Install Electron packager
-        run: npm install --no-save electron electron-builder
+        run: npm install --no-audit --no-fund --legacy-peer-deps --save-dev electron electron-builder
 
       - name: Package Windows Setup and Portable .exe
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: false
         run: npx electron-builder --win nsis portable --x64 --publish never
 
       - name: Upload Windows executables
